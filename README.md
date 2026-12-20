@@ -35,7 +35,10 @@ Sleep at the cottage to heal, start the next day, and save. Each completed daily
 
 ## Music credits
 
-The Windows music edition includes *Busy Bees*, *Take You With Me*, and *Ballad of the Mirrors* by **Jellyraymen**, with permission. Jellyraymen performed and produced *Busy Bees*, and Ben Stringham wrote it. The original releases credit **9355249 Records DK** for the recordings. [Official artist links](https://linktr.ee/jellyraymen) · [Farlands music edition credits](https://github.com/ItsVeyraGit/farlands-play/releases/tag/windows-music-1.0.0)
+The Windows music edition includes *Busy Bees*, *Take You With Me*, and *Ballad of the Mirrors* by **Jellyraymen**. I contacted Jellyraymen to ask for permission to use these recordings and haven’t heard back. The public download uses the original Farlands theme, Meadow Morning.
+
+If you’re a rights holder and would like a credit or link removed, contact me through this project’s GitHub page and I’ll remove it.
+The original releases credit **9355249 Records DK** for the recordings. [Official artist links](https://linktr.ee/jellyraymen) · [Farlands music edition credits](https://github.com/ItsVeyraGit/farlands-play/releases/tag/windows-music-1.0.0)
 
 ## Feedback
 
