@@ -59,7 +59,7 @@ kbd { display: inline-block; padding: 0 .26em; font: .9rem/1.5 ui-monospace, mon
 .site-footer p { padding-block: 1.2rem 1.65rem; margin: 0; border-top: 1px solid var(--edge); color: var(--muted); font-size: .9rem; }
 
 @media (max-width: 47rem) {
-  .hero, .guide { grid-template-columns: 1fr; }
+  .hero, .guide { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 2.5rem 3.35rem; }
   .hero h1 { font-size: clamp(3.9rem, 15vw, 6.3rem); }
 }
