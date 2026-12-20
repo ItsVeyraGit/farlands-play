@@ -38,11 +38,15 @@ p { margin: .8rem 0 0; }
 .hero .platform { color: var(--muted); font-size: .9rem; }
 .hero-image { margin: 0; padding: 6px; border: 1px solid #9a8d65; border-radius: 6px; background: #394b3b; box-shadow: .55rem .65rem 0 #1f3025; }
 .hero-image img { border-radius: 2px; image-rendering: pixelated; }
-.download { display: inline-flex; justify-content: space-between; align-items: center; gap: 1.7rem; margin-top: 1.65rem; padding: .8rem 1.1rem; border-radius: 4px; background: var(--meadow); color: #23332a; text-decoration: none; font-weight: 700; }
+.downloads { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin-top: 1.65rem; }
+.download { display: inline-flex; justify-content: space-between; align-items: center; gap: .9rem; padding: .8rem 1.1rem; border-radius: 4px; background: var(--meadow); color: #23332a; text-decoration: none; font-weight: 700; }
 .download:hover { background: var(--gold); color: #23332a; }
+.download-secondary { background: var(--surface); color: var(--meadow); box-shadow: inset 0 0 0 1px var(--edge); }
+.download-secondary:hover { background: var(--meadow); color: #23332a; }
 
 .guide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .82fr); align-items: center; gap: clamp(1.5rem, 5vw, 5rem); padding: clamp(1.25rem, 4vw, 3.15rem); background: var(--surface); border: 1px solid var(--edge); border-radius: 6px; }
-.guide p { color: var(--muted); }
+.guide h3 { margin: 1.2rem 0 0; font-size: 1.05rem; }
+.guide p { color: var(--muted); margin-top: .35rem; }
 .guide img { image-rendering: pixelated; border: 1px solid var(--edge); border-radius: 4px; }
 .controls { display: grid; gap: .55rem; margin: 1.35rem 0 0; }
 .controls div { display: grid; grid-template-columns: 7rem 1fr; align-items: baseline; gap: .6rem; }
